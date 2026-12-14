@@ -25,7 +25,7 @@ jobs:
     steps:
     # uses: uses a pre-built action—written by others and published on GitHub—much like a library;
     # run: executes a command in the terminal
-    - uses: actions/checkout@v4 # download PR branch
+    - uses: actions/checkout@v7 # download PR branch
     - uses: pnpm/setup@v3 # installs node, pnpm and the dependencies exactly like in the lockfile
       with:
         runtime: node@${{ matrix.node-version }}
