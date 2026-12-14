@@ -20,6 +20,8 @@ jobs:
     strategy:
       matrix:
         node-version: [24.x]
+        # The check name "build (<version>)" is required by the GitHub ruleset "protect-main" (Settings → Rules → Rulesets) in Require status checks to pass
+        # so when you change node-version, update it there too
         # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
 
     steps:
