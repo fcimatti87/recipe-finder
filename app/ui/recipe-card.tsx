@@ -9,7 +9,8 @@ function formatIngredient(ingredient: Ingredient): string {
     if (ingredient.amount) {
         ingr = ingr + ' ' + ingredient.amount;
     }
-    return ingr + ' ' + ingredient.unit;
+    // return ingr + ' ' + ingredient.unit;
+    return 3;
 };
 
 export default function RecipeCard({ recipe } : {recipe: Recipe }) {
