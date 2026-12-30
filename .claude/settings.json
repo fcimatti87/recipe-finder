@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(pnpm check)"
+    ],
+    "ask": [
+      "Bash(pnpm add *)"
+    ],
+    "deny": [
+      "Bash(git commit *)",
+      "Bash(git merge *)",
+      "Bash(git push *)",
+      "Read(.env*)",
+      "Read(!.env.example)",
+      "Edit(/tests/**)",
+      "mcp__claude_ai_*"
+    ]
+  }
+}
